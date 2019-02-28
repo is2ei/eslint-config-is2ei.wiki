@@ -1,1 +1,4 @@
-Welcome to the eslint-config-is2ei wiki!
+
+| npm | Repsitory |
+|-----|-----------|
+| [eslint-config-standard](https://www.npmjs.com/package/eslint-config-standard) | [standard/eslint-config-standard](https://github.com/standard/eslint-config-standard) |
