@@ -1,4 +1,5 @@
 - [Shareable Configs](https://eslint.org/docs/developer-guide/shareable-configs)
+- [npm Developer Guide](https://docs.npmjs.com/misc/developers)
 
 | npm | Repsitory |
 |-----|-----------|
