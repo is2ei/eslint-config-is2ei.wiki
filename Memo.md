@@ -1,4 +1,4 @@
-- [Rules](https://eslint.org/docs/rules/)
+- [List of available rules - ESLint - Pluggable JavaScript linter](https://eslint.org/docs/rules/)
 - [Shareable Configs](https://eslint.org/docs/developer-guide/shareable-configs)
 - [npm Developer Guide](https://docs.npmjs.com/misc/developers)
 
